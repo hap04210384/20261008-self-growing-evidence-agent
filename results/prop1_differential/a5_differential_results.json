@@ -1,0 +1,1868 @@
+{
+ "summary": {
+  "cases": 206,
+  "failed": 0,
+  "total_stages": 1153,
+  "families": {
+   "uniform": 100,
+   "tie-dense": 100,
+   "handcrafted": 6
+  }
+ },
+ "results": [
+  {
+   "tag": "u000",
+   "family": "uniform",
+   "items": 6,
+   "trans": 8,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u001",
+   "family": "uniform",
+   "items": 7,
+   "trans": 12,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u002",
+   "family": "uniform",
+   "items": 8,
+   "trans": 6,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u003",
+   "family": "uniform",
+   "items": 6,
+   "trans": 7,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u004",
+   "family": "uniform",
+   "items": 6,
+   "trans": 20,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u005",
+   "family": "uniform",
+   "items": 3,
+   "trans": 18,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u006",
+   "family": "uniform",
+   "items": 4,
+   "trans": 15,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u007",
+   "family": "uniform",
+   "items": 4,
+   "trans": 11,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u008",
+   "family": "uniform",
+   "items": 3,
+   "trans": 19,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u009",
+   "family": "uniform",
+   "items": 5,
+   "trans": 8,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u010",
+   "family": "uniform",
+   "items": 3,
+   "trans": 13,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u011",
+   "family": "uniform",
+   "items": 6,
+   "trans": 9,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u012",
+   "family": "uniform",
+   "items": 6,
+   "trans": 15,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u013",
+   "family": "uniform",
+   "items": 6,
+   "trans": 10,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u014",
+   "family": "uniform",
+   "items": 3,
+   "trans": 8,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u015",
+   "family": "uniform",
+   "items": 3,
+   "trans": 7,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u016",
+   "family": "uniform",
+   "items": 7,
+   "trans": 7,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u017",
+   "family": "uniform",
+   "items": 6,
+   "trans": 18,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u018",
+   "family": "uniform",
+   "items": 8,
+   "trans": 9,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u019",
+   "family": "uniform",
+   "items": 4,
+   "trans": 20,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u020",
+   "family": "uniform",
+   "items": 3,
+   "trans": 10,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u021",
+   "family": "uniform",
+   "items": 8,
+   "trans": 16,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u022",
+   "family": "uniform",
+   "items": 7,
+   "trans": 9,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u023",
+   "family": "uniform",
+   "items": 7,
+   "trans": 18,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u024",
+   "family": "uniform",
+   "items": 7,
+   "trans": 18,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u025",
+   "family": "uniform",
+   "items": 3,
+   "trans": 18,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u026",
+   "family": "uniform",
+   "items": 4,
+   "trans": 19,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u027",
+   "family": "uniform",
+   "items": 3,
+   "trans": 10,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u028",
+   "family": "uniform",
+   "items": 3,
+   "trans": 13,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u029",
+   "family": "uniform",
+   "items": 4,
+   "trans": 17,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u030",
+   "family": "uniform",
+   "items": 3,
+   "trans": 20,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u031",
+   "family": "uniform",
+   "items": 5,
+   "trans": 11,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u032",
+   "family": "uniform",
+   "items": 6,
+   "trans": 12,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u033",
+   "family": "uniform",
+   "items": 7,
+   "trans": 10,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u034",
+   "family": "uniform",
+   "items": 3,
+   "trans": 12,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u035",
+   "family": "uniform",
+   "items": 8,
+   "trans": 19,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u036",
+   "family": "uniform",
+   "items": 3,
+   "trans": 6,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u037",
+   "family": "uniform",
+   "items": 7,
+   "trans": 8,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u038",
+   "family": "uniform",
+   "items": 3,
+   "trans": 15,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u039",
+   "family": "uniform",
+   "items": 4,
+   "trans": 12,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u040",
+   "family": "uniform",
+   "items": 8,
+   "trans": 8,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u041",
+   "family": "uniform",
+   "items": 4,
+   "trans": 17,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u042",
+   "family": "uniform",
+   "items": 4,
+   "trans": 12,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u043",
+   "family": "uniform",
+   "items": 7,
+   "trans": 20,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u044",
+   "family": "uniform",
+   "items": 4,
+   "trans": 16,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u045",
+   "family": "uniform",
+   "items": 5,
+   "trans": 10,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u046",
+   "family": "uniform",
+   "items": 8,
+   "trans": 6,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u047",
+   "family": "uniform",
+   "items": 4,
+   "trans": 17,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u048",
+   "family": "uniform",
+   "items": 5,
+   "trans": 8,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u049",
+   "family": "uniform",
+   "items": 5,
+   "trans": 19,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u050",
+   "family": "uniform",
+   "items": 8,
+   "trans": 16,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u051",
+   "family": "uniform",
+   "items": 8,
+   "trans": 11,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u052",
+   "family": "uniform",
+   "items": 5,
+   "trans": 11,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u053",
+   "family": "uniform",
+   "items": 8,
+   "trans": 17,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u054",
+   "family": "uniform",
+   "items": 7,
+   "trans": 7,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u055",
+   "family": "uniform",
+   "items": 6,
+   "trans": 19,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u056",
+   "family": "uniform",
+   "items": 3,
+   "trans": 6,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u057",
+   "family": "uniform",
+   "items": 6,
+   "trans": 11,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u058",
+   "family": "uniform",
+   "items": 3,
+   "trans": 7,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u059",
+   "family": "uniform",
+   "items": 4,
+   "trans": 15,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u060",
+   "family": "uniform",
+   "items": 7,
+   "trans": 19,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u061",
+   "family": "uniform",
+   "items": 8,
+   "trans": 7,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u062",
+   "family": "uniform",
+   "items": 4,
+   "trans": 9,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u063",
+   "family": "uniform",
+   "items": 4,
+   "trans": 10,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u064",
+   "family": "uniform",
+   "items": 7,
+   "trans": 18,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u065",
+   "family": "uniform",
+   "items": 3,
+   "trans": 9,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u066",
+   "family": "uniform",
+   "items": 5,
+   "trans": 7,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u067",
+   "family": "uniform",
+   "items": 6,
+   "trans": 11,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u068",
+   "family": "uniform",
+   "items": 3,
+   "trans": 19,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u069",
+   "family": "uniform",
+   "items": 8,
+   "trans": 19,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u070",
+   "family": "uniform",
+   "items": 7,
+   "trans": 17,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u071",
+   "family": "uniform",
+   "items": 4,
+   "trans": 16,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u072",
+   "family": "uniform",
+   "items": 3,
+   "trans": 13,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u073",
+   "family": "uniform",
+   "items": 6,
+   "trans": 6,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u074",
+   "family": "uniform",
+   "items": 3,
+   "trans": 17,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u075",
+   "family": "uniform",
+   "items": 5,
+   "trans": 17,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u076",
+   "family": "uniform",
+   "items": 3,
+   "trans": 9,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u077",
+   "family": "uniform",
+   "items": 8,
+   "trans": 9,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u078",
+   "family": "uniform",
+   "items": 3,
+   "trans": 16,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u079",
+   "family": "uniform",
+   "items": 8,
+   "trans": 17,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u080",
+   "family": "uniform",
+   "items": 7,
+   "trans": 15,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u081",
+   "family": "uniform",
+   "items": 4,
+   "trans": 8,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u082",
+   "family": "uniform",
+   "items": 4,
+   "trans": 10,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u083",
+   "family": "uniform",
+   "items": 7,
+   "trans": 6,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u084",
+   "family": "uniform",
+   "items": 3,
+   "trans": 9,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u085",
+   "family": "uniform",
+   "items": 5,
+   "trans": 18,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u086",
+   "family": "uniform",
+   "items": 8,
+   "trans": 13,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u087",
+   "family": "uniform",
+   "items": 7,
+   "trans": 16,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u088",
+   "family": "uniform",
+   "items": 6,
+   "trans": 12,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u089",
+   "family": "uniform",
+   "items": 7,
+   "trans": 16,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u090",
+   "family": "uniform",
+   "items": 8,
+   "trans": 17,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u091",
+   "family": "uniform",
+   "items": 7,
+   "trans": 8,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u092",
+   "family": "uniform",
+   "items": 4,
+   "trans": 16,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u093",
+   "family": "uniform",
+   "items": 3,
+   "trans": 19,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u094",
+   "family": "uniform",
+   "items": 4,
+   "trans": 17,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u095",
+   "family": "uniform",
+   "items": 5,
+   "trans": 6,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u096",
+   "family": "uniform",
+   "items": 8,
+   "trans": 14,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u097",
+   "family": "uniform",
+   "items": 8,
+   "trans": 14,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u098",
+   "family": "uniform",
+   "items": 8,
+   "trans": 18,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "u099",
+   "family": "uniform",
+   "items": 5,
+   "trans": 16,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t000",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 14,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t001",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 15,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t002",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 16,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t003",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 24,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t004",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 20,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t005",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 22,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t006",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 23,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t007",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 16,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t008",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 22,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t009",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 14,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t010",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 10,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t011",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 20,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t012",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 12,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t013",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 17,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t014",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 18,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t015",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 13,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t016",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 24,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t017",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 17,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t018",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 16,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t019",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 20,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t020",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 24,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t021",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 13,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t022",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 16,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t023",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 12,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t024",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 21,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t025",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 16,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t026",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 13,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t027",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 13,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t028",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 14,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t029",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 14,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t030",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 16,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t031",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 21,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t032",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 15,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t033",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 16,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t034",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 12,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t035",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 22,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t036",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 8,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t037",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 15,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t038",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 19,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t039",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 18,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t040",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 8,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t041",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 14,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t042",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 12,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t043",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 8,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t044",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 16,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t045",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 23,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t046",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 23,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t047",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 15,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t048",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 15,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t049",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 15,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t050",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 14,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t051",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 19,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t052",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 8,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t053",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 24,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t054",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 24,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t055",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 12,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t056",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 19,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t057",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 22,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t058",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 9,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t059",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 19,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t060",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 23,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t061",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 9,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t062",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 8,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t063",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 17,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t064",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 17,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t065",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 15,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t066",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 13,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t067",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 17,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t068",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 22,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t069",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 13,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t070",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 20,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t071",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 22,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t072",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 17,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t073",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 12,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t074",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 10,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t075",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 14,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t076",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 18,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t077",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 18,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t078",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 14,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t079",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 22,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t080",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 20,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t081",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 15,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t082",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 18,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t083",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 18,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t084",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 11,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t085",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 14,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t086",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 14,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t087",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 23,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t088",
+   "family": "tie-dense",
+   "items": 6,
+   "trans": 14,
+   "stages": 6,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t089",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 18,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t090",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 16,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t091",
+   "family": "tie-dense",
+   "items": 8,
+   "trans": 14,
+   "stages": 8,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t092",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 24,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t093",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 17,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t094",
+   "family": "tie-dense",
+   "items": 7,
+   "trans": 24,
+   "stages": 7,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t095",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 9,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t096",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 21,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t097",
+   "family": "tie-dense",
+   "items": 4,
+   "trans": 24,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t098",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 17,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "t099",
+   "family": "tie-dense",
+   "items": 5,
+   "trans": 23,
+   "stages": 5,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "editor_example",
+   "family": "handcrafted",
+   "items": 3,
+   "trans": 5,
+   "stages": 3,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "hc_two_item",
+   "family": "handcrafted",
+   "items": 2,
+   "trans": 4,
+   "stages": 2,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "hc_isolate",
+   "family": "handcrafted",
+   "items": 4,
+   "trans": 4,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "hc_boundary",
+   "family": "handcrafted",
+   "items": 4,
+   "trans": 10,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "hc_chain4",
+   "family": "handcrafted",
+   "items": 4,
+   "trans": 12,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  },
+  {
+   "tag": "hc_alltie",
+   "family": "handcrafted",
+   "items": 4,
+   "trans": 7,
+   "stages": 4,
+   "pass": true,
+   "msg": ""
+  }
+ ]
+}

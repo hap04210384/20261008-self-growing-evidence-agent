@@ -71,6 +71,9 @@ exact outputs reported in the manuscript; every command regenerates them.
 | §4.14 deterministic matching baseline (SKAB 60/198 windows) | matcher | `python experiments/exp_deterministic_matcher.py` |
 | §4.14 deterministic matcher, CWRU leave-one-fault-class-out | matcher LOFO | `python experiments/exp_deterministic_matcher_lofo.py` |
 | exact two-sided McNemar p-values (all experiments) | stats | `python experiments/exact_mcnemar_all.py` |
+| §4.15 mechanical consumers (weighted voting / CBA-style / template) + LLM fault naming & physical attribution, LORO protocol (Table 15) | naming | `python experiments/exp_naming_loro.py` then `python experiments/summarize_naming.py` |
+| §4.15 binary-classification ablation behind naming collapse | naming-binary | `python experiments/exp_binary_loro_full.py` (smoke check: `python experiments/smoke_binary_prompt.py`) |
+| Proposition 1 differential validation vs brute force (206 random databases, 1,153 stages, all agreed set-for-set) | prop1-diff | `python experiments/a5_differential_test.py` |
 | Fig. 1 framework schematic | — | design source under the manuscript workspace (`figures/fig1_framework/`) |
 
 Auxiliary: `python code/pipeline/exp_export_datasets.py` re-exports the raw
