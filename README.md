@@ -100,6 +100,17 @@ are embedded in the scripts for reviewer inspection. `experiments/exp_llm_diagno
 is the earlier 60-window pilot retained for provenance; the paper reports
 the 198-window run.
 
+## Lift reporting convention
+
+The manuscript defines lift(X) = Pr(X | faulty) / Pr(X). For a pattern that
+never occurs in normal windows this statistic is **finite**: it saturates
+exactly at the inverse fault prevalence 1/Pr(faulty). The JSON libraries under
+`results/` print `"inf"` for such patterns purely as a **flag** meaning "not
+observed in normal windows"; it is not a value of the lift function, and among
+exclusive patterns lift carries no ordinal information (ranking falls back to
+anomalous-window support). This matches the convention stated in Section 3.5
+of the manuscript.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Benchmark datasets retain their own licenses and
