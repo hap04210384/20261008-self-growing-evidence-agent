@@ -9,6 +9,61 @@ Xinjiang Zhang, Wei Yu, Jun Yang, and Yalong Zhang.
 *Entropy* **2026**, 28(12), 1410.
 [https://doi.org/10.3390/e28121410](https://doi.org/10.3390/e28121410)
 
+## Citation
+
+If you use this code, please cite our paper:
+
+> Zhang, X., Yu, W., Yang, J., & Zhang, Y. (2026). Fault diagnosis of industrial
+> sensor streams based on self-growing frequent-pattern evidence: Anytime
+> threshold-free mining with LLM grounding. *Entropy*, 28(12), Article 1410.
+> https://doi.org/10.3390/e28121410
+
+### APA 7
+
+```text
+Zhang, X., Yu, W., Yang, J., & Zhang, Y. (2026). Fault diagnosis of industrial sensor streams based on self-growing frequent-pattern evidence: Anytime threshold-free mining with LLM grounding. Entropy, 28(12), Article 1410. https://doi.org/10.3390/e28121410
+```
+
+### MLA 9
+
+```text
+Zhang, Xinjiang, et al. “Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding.” Entropy, vol. 28, no. 12, 2026, article 1410. MDPI, https://doi.org/10.3390/e28121410.
+```
+
+### Chicago author–date
+
+```text
+Zhang, Xinjiang, Wei Yu, Jun Yang, and Yalong Zhang. 2026. “Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding.” Entropy 28 (12): 1410. https://doi.org/10.3390/e28121410.
+```
+
+### IEEE
+
+```text
+X. Zhang, W. Yu, J. Yang, and Y. Zhang, “Fault diagnosis of industrial sensor streams based on self-growing frequent-pattern evidence: Anytime threshold-free mining with LLM grounding,” Entropy, vol. 28, no. 12, Art. no. 1410, Dec. 2026, doi: 10.3390/e28121410.
+```
+
+### GB/T 7714—2015
+
+```text
+ZHANG Xinjiang, YU Wei, YANG Jun, et al. Fault diagnosis of industrial sensor streams based on self-growing frequent-pattern evidence: Anytime threshold-free mining with LLM grounding[J]. Entropy, 2026, 28(12): 1410. DOI: 10.3390/e28121410.
+```
+
+### BibTeX
+
+```bibtex
+@article{zhang2026fault,
+  author  = {Zhang, Xinjiang and Yu, Wei and Yang, Jun and Zhang, Yalong},
+  title   = {Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding},
+  journal = {Entropy},
+  year    = {2026},
+  volume  = {28},
+  number  = {12},
+  pages   = {1410},
+  doi     = {10.3390/e28121410},
+  url     = {https://doi.org/10.3390/e28121410}
+}
+```
+
 Industrial IoT sensor networks generate massive multivariate telemetry, yet
 diagnosis pipelines that exploit cross-sensor co-occurrence patterns remain
 impractical: mining algorithms demand preset support thresholds that field
@@ -128,58 +183,3 @@ of the paper.
 
 MIT, see [LICENSE](LICENSE). Benchmark datasets retain their own licenses and
 are not redistributed here.
-
-## Citation
-
-If you use this code, please cite our paper:
-
-> Zhang, X., Yu, W., Yang, J., & Zhang, Y. (2026). Fault diagnosis of industrial
-> sensor streams based on self-growing frequent-pattern evidence: Anytime
-> threshold-free mining with LLM grounding. *Entropy*, 28(12), Article 1410.
-> https://doi.org/10.3390/e28121410
-
-### APA 7
-
-```text
-Zhang, X., Yu, W., Yang, J., & Zhang, Y. (2026). Fault diagnosis of industrial sensor streams based on self-growing frequent-pattern evidence: Anytime threshold-free mining with LLM grounding. Entropy, 28(12), Article 1410. https://doi.org/10.3390/e28121410
-```
-
-### MLA 9
-
-```text
-Zhang, Xinjiang, et al. “Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding.” Entropy, vol. 28, no. 12, 2026, article 1410. MDPI, https://doi.org/10.3390/e28121410.
-```
-
-### Chicago author–date
-
-```text
-Zhang, Xinjiang, Wei Yu, Jun Yang, and Yalong Zhang. 2026. “Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding.” Entropy 28 (12): 1410. https://doi.org/10.3390/e28121410.
-```
-
-### IEEE
-
-```text
-X. Zhang, W. Yu, J. Yang, and Y. Zhang, “Fault diagnosis of industrial sensor streams based on self-growing frequent-pattern evidence: Anytime threshold-free mining with LLM grounding,” Entropy, vol. 28, no. 12, Art. no. 1410, Dec. 2026, doi: 10.3390/e28121410.
-```
-
-### GB/T 7714—2015
-
-```text
-ZHANG Xinjiang, YU Wei, YANG Jun, et al. Fault diagnosis of industrial sensor streams based on self-growing frequent-pattern evidence: Anytime threshold-free mining with LLM grounding[J]. Entropy, 2026, 28(12): 1410. DOI: 10.3390/e28121410.
-```
-
-### BibTeX
-
-```bibtex
-@article{zhang2026fault,
-  author  = {Zhang, Xinjiang and Yu, Wei and Yang, Jun and Zhang, Yalong},
-  title   = {Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding},
-  journal = {Entropy},
-  year    = {2026},
-  volume  = {28},
-  number  = {12},
-  pages   = {1410},
-  doi     = {10.3390/e28121410},
-  url     = {https://doi.org/10.3390/e28121410}
-}
-```
