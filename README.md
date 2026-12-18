@@ -1,6 +1,12 @@
 # Self-Growing Sensor Evidence for Interpretable IIoT Fault Diagnosis
 
-Reproducibility package for a manuscript currently under peer review.
+Reproducibility package for the peer-reviewed paper:
+
+**Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing
+Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding**,
+Xinjiang Zhang, Wei Yu, Jun Yang, and Yalong Zhang.
+*Entropy* **2026**, 28(12), 1410.
+[https://doi.org/10.3390/e28121410](https://doi.org/10.3390/e28121410)
 
 Industrial IoT sensor networks generate massive multivariate telemetry, yet
 diagnosis pipelines that exploit cross-sensor co-occurrence patterns remain
@@ -13,7 +19,7 @@ interruptible at any moment — into a library of maximal frequent patterns
 those patterns, so every diagnostic claim is auditable against mined evidence.
 
 Two mining engines are included as source code (each described by pseudocode
-in the manuscript):
+in the paper):
 
 | Engine | Role | Location |
 |---|---|---|
@@ -29,8 +35,8 @@ code/
   pipeline/          full analysis pipeline: discretization, transactionization,
                      engine adapter, and experiment scripts E1/E4/E5
 experiments/         ablation scripts: E6/E7 (front end) and LLM diagnosis
-tools/               figure plotting scripts (all manuscript figures)
-results/             complete experiment outputs reported in the manuscript
+tools/               figure plotting scripts (all paper figures)
+results/             complete experiment outputs reported in the paper
 data/                exported FIMI transactions + download instructions
                      for the raw benchmark datasets (not committed)
 ```
@@ -55,7 +61,7 @@ committed SHA-256 manifests.
 ## Experiment → paper mapping
 
 All commands are run from the repository root. `results/` already contains the
-exact outputs reported in the manuscript; every command regenerates them.
+exact outputs reported in the paper; every command regenerates them.
 
 | Paper output | Experiment | Command |
 |---|---|---|
@@ -102,21 +108,72 @@ the 198-window run.
 
 ## Lift reporting convention
 
-The manuscript defines lift(X) = Pr(X | faulty) / Pr(X). For a pattern that
+The paper defines lift(X) = Pr(X | faulty) / Pr(X). For a pattern that
 never occurs in normal windows this statistic is **finite**: it saturates
 exactly at the inverse fault prevalence 1/Pr(faulty). The JSON libraries under
 `results/` print `"inf"` for such patterns purely as a **flag** meaning "not
 observed in normal windows"; it is not a value of the lift function, and among
 exclusive patterns lift carries no ordinal information (ranking falls back to
 anomalous-window support). This matches the convention stated in Section 3.5
-of the manuscript.
+of the paper.
 
 ## License
 
 MIT, see [LICENSE](LICENSE). Benchmark datasets retain their own licenses and
 are not redistributed here.
 
-## Citation
+## Citing this repository
 
-See [CITATION.cff](CITATION.cff). If the manuscript is accepted, the entry
-will be updated with volume and DOI.
+If you use this code or these reproducibility materials, please cite the
+associated paper:
+
+> Zhang, X., Yu, W., Yang, J., & Zhang, Y. (2026). Fault diagnosis of industrial
+> sensor streams based on self-growing frequent-pattern evidence: Anytime
+> threshold-free mining with LLM grounding. *Entropy*, 28(12), Article 1410.
+> https://doi.org/10.3390/e28121410
+
+### APA 7
+
+```text
+Zhang, X., Yu, W., Yang, J., & Zhang, Y. (2026). Fault diagnosis of industrial sensor streams based on self-growing frequent-pattern evidence: Anytime threshold-free mining with LLM grounding. Entropy, 28(12), Article 1410. https://doi.org/10.3390/e28121410
+```
+
+### MLA 9
+
+```text
+Zhang, Xinjiang, et al. “Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding.” Entropy, vol. 28, no. 12, 2026, article 1410. MDPI, https://doi.org/10.3390/e28121410.
+```
+
+### Chicago author–date
+
+```text
+Zhang, Xinjiang, Wei Yu, Jun Yang, and Yalong Zhang. 2026. “Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding.” Entropy 28 (12): 1410. https://doi.org/10.3390/e28121410.
+```
+
+### IEEE
+
+```text
+X. Zhang, W. Yu, J. Yang, and Y. Zhang, “Fault diagnosis of industrial sensor streams based on self-growing frequent-pattern evidence: Anytime threshold-free mining with LLM grounding,” Entropy, vol. 28, no. 12, Art. no. 1410, Dec. 2026, doi: 10.3390/e28121410.
+```
+
+### GB/T 7714—2015
+
+```text
+ZHANG Xinjiang, YU Wei, YANG Jun, et al. Fault diagnosis of industrial sensor streams based on self-growing frequent-pattern evidence: Anytime threshold-free mining with LLM grounding[J]. Entropy, 2026, 28(12): 1410. DOI: 10.3390/e28121410.
+```
+
+### BibTeX
+
+```bibtex
+@article{zhang2026fault,
+  author  = {Zhang, Xinjiang and Yu, Wei and Yang, Jun and Zhang, Yalong},
+  title   = {Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding},
+  journal = {Entropy},
+  year    = {2026},
+  volume  = {28},
+  number  = {12},
+  pages   = {1410},
+  doi     = {10.3390/e28121410},
+  url     = {https://doi.org/10.3390/e28121410}
+}
+```
