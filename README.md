@@ -1,6 +1,7 @@
 # Self-Growing Sensor Evidence for Interpretable IIoT Fault Diagnosis
 
-Reproducibility package for the peer-reviewed paper:
+This repository contains the code, experiment drivers, frozen prompts, and
+reproducibility materials for the paper:
 
 **Fault Diagnosis of Industrial Sensor Streams Based on Self-Growing
 Frequent-Pattern Evidence: Anytime Threshold-Free Mining with LLM Grounding**,
@@ -128,10 +129,9 @@ of the paper.
 MIT, see [LICENSE](LICENSE). Benchmark datasets retain their own licenses and
 are not redistributed here.
 
-## Citing this repository
+## Citation
 
-If you use this code or these reproducibility materials, please cite the
-associated paper:
+If you use this code, please cite our paper:
 
 > Zhang, X., Yu, W., Yang, J., & Zhang, Y. (2026). Fault diagnosis of industrial
 > sensor streams based on self-growing frequent-pattern evidence: Anytime
