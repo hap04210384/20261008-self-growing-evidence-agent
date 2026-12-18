@@ -60,24 +60,28 @@ committed SHA-256 manifests.
 
 ## Experiment → paper mapping
 
-All commands are run from the repository root. `results/` already contains the
-exact outputs reported in the paper; every command regenerates them.
+All commands are run from the repository root. `results/` contains the exact
+outputs reported in the paper, and each mapped command regenerates its
+corresponding result.
 
 | Paper output | Experiment | Command |
 |---|---|---|
-| §4.1 pattern–fault cross-check | E1 | `python code/pipeline/exp_e1_crosscheck.py` |
+| §4.1 + Table 3 pattern–physics correspondence | E1 + faultclass | `python code/pipeline/exp_e1_crosscheck.py`; `python code/pipeline/exp_faultclass.py` |
 | Fig. 2 anytime coverage curve | E4 | `python code/pipeline/exp_e4_anytime.py` then `python tools/plot_e4_curve.py` |
 | Fig. 3 threshold sensitivity | E5 data | `python code/pipeline/exp_e5_efficiency.py` then `python tools/plot_threshold_sensitivity.py` |
-| Fig. 4 + Table 3 BMMA speedup (incl. CPU-vectorization baseline) | E5 + E6-CPU | `python tools/plot_bmma_speedup.py` (E5) and `python code/pipeline/exp_e6_cpuvec.py` (CPU vec) |
+| Fig. 4 + Table 4 BMMA speedup (incl. CPU-vectorization baseline) | E5 + E6-CPU | `python tools/plot_bmma_speedup.py` (E5) and `python code/pipeline/exp_e6_cpuvec.py` (CPU vec) |
 | §4.3 cross-dataset patterns | spike | `python code/pipeline/multi_dataset_spike.py --data data --out results/spike_v2` |
-| Fig. 5 LLM diagnosis ablation | E-LLM | see below |
-| Fig. 6 evidence-budget ablation + Table 4 | E-LLM budget | see below |
-| Fig. 7 discretizer & window ablation | E6/E7 | `python experiments/exp_e6e7_ablation.py` then `python tools/plot_e6e7.py` |
-| Table 5 discretization-granularity ablation | E8 | `python experiments/exp_e8_granularity.py` |
-| §4.14 deterministic matching baseline (SKAB 60/198 windows) | matcher | `python experiments/exp_deterministic_matcher.py` |
-| §4.14 deterministic matcher, CWRU leave-one-fault-class-out | matcher LOFO | `python experiments/exp_deterministic_matcher_lofo.py` |
+| Fig. 5 + Table 5 evidence-grounded diagnosis under model shift | E-LLM + small tiers | see below |
+| Table 6 HAI diagnosis pilot | E-HAI | `python experiments/exp_llm_hai.py` then `python experiments/summarize_hai_diag.py` |
+| Table 7 leakage-free diagnosis (LORO) | E-LORO | `python experiments/exp_llm_loro.py` then `python experiments/summarize_loro.py` |
+| §4.7 random-evidence and Apriori controls | E-baseline | `python experiments/exp_llm_baseline.py` |
+| Fig. 6 + Table 8 evidence-budget ablation | E-LLM budget | see below |
+| §4.8 evidence-selection robustness | E9 | `python experiments/exp_e9_sensitivity.py` |
+| Fig. 7 + Table 10 discretizer and window ablation | E6/E7 + E8 | `python experiments/exp_e6e7_ablation.py` then `python tools/plot_e6e7.py`; `python experiments/exp_e8_granularity.py` |
+| Table 12 CWRU leave-one-fault-class-out | matcher LOFO | `python experiments/exp_deterministic_matcher_lofo.py` |
 | exact two-sided McNemar p-values (all experiments) | stats | `python experiments/exact_mcnemar_all.py` |
-| §4.15 mechanical consumers (weighted voting / CBA-style / template) + LLM fault naming & physical attribution, LORO protocol (Table 15) | naming | `python experiments/exp_naming_loro.py` then `python experiments/summarize_naming.py` |
+| Table 14 deterministic matching baseline (SKAB 60/198 windows) | matcher | `python experiments/exp_deterministic_matcher.py` |
+| Table 15 mechanical consumers + LLM fault naming and attribution | naming | `python experiments/exp_naming_loro.py` then `python experiments/summarize_naming.py` |
 | §4.15 binary-classification ablation behind naming collapse | naming-binary | `python experiments/exp_binary_loro_full.py` (smoke check: `python experiments/smoke_binary_prompt.py`) |
 | Proposition 1 differential validation vs brute force (206 random databases, 1,153 stages, all agreed set-for-set) | prop1-diff | `python experiments/a5_differential_test.py` |
 | Fig. 1 framework schematic | — | design source under the manuscript workspace (`figures/fig1_framework/`) |
@@ -87,24 +91,26 @@ datasets into the integer-transaction files under `data/fimi/` that the
 engines consume; `python code/pipeline/validate_mine_mfi.py` cross-checks the
 reference Python miner against both engines on gold datasets.
 
-### LLM diagnosis (Fig. 5, Fig. 6, Table 4)
+### LLM diagnosis (Fig. 5, Fig. 6, Tables 5 and 8)
 
 ```bash
 cp experiments/.env.example experiments/.env   # fill in your own keys
 python experiments/exp_llm_scaleup.py          # 198 windows: 1188 diagnosis calls
                                                # + 2970 budget-ablation calls
 python experiments/summarize_llm_diag.py       # Fig. 5 data + summary.json
-python experiments/summarize_llm_budget.py     # Fig. 6 data + budget_stats.json (Table 4)
+python experiments/summarize_llm_budget.py     # Fig. 6 data + budget_stats.json (Table 8)
+python experiments/exp_llm_small_models.py     # two smaller API tiers (Table 5)
+python experiments/summarize_llm_small.py
 ```
 
-Three providers are used exactly as in the paper (DeepSeek-V3, Qwen-Plus,
-GLM-4-Air); all calls go through standard OpenAI-compatible chat endpoints.
-The frozen prompt, sampling (198 balanced SKAB windows — 33 normal and 33
-faulty per valve-1, valve-2, and other-fault run, seed 42), retry policy
-(transport/parse errors only, never resampling answers), and parsing logic
-are embedded in the scripts for reviewer inspection. `experiments/exp_llm_diagnosis.py`
-is the earlier 60-window pilot retained for provenance; the paper reports
-the 198-window run.
+Five providers are used exactly as in the paper (DeepSeek-V3, Qwen-Plus,
+GLM-4-Air, GLM-4-Flash, and Qwen-Turbo); all calls go through standard
+OpenAI-compatible chat endpoints. The frozen prompt, sampling (198 balanced
+SKAB windows — 33 normal and 33 faulty per valve-1, valve-2, and other-fault
+run, seed 42), retry policy (transport/parse errors only, never resampling
+answers), and parsing logic are embedded in the scripts for reviewer
+inspection. `experiments/exp_llm_diagnosis.py` is the earlier 60-window pilot
+retained for provenance; the paper reports the 198-window run.
 
 ## Lift reporting convention
 
